@@ -1,4 +1,4 @@
-# 源节点 · Axiom
+# 源节点 · Axiom **简体中文** | [English](README_EN.md)
 
 ![Version](https://img.shields.io/badge/version-v1.0.0-blue)
 ![Platform](https://img.shields.io/badge/platform-Windows%2010%20%2F%2011-0078D6)
