@@ -1,0 +1,49 @@
+# Build & runtime outputs
+bin/
+obj/
+app/
+publish/
+out/
+
+# Local data, caches, logs & secrets
+data/
+logs/
+cache/
+results/
+backup/
+offline/results/
+mail_cache/
+snippets.json
+*.dpapi
+*.log
+*.bak
+*.tmp
+*.old
+.env
+.env.*
+auth.json
+credentials.json
+
+# Packaging & binaries
+*.zip
+*.exe
+*.dll
+*.pdb
+*.so
+*.dylib
+
+# Local tooling & isolation markers
+.cli/
+.tmp/
+.http/
+.isolation
+.vs/
+.vscode/
+.idea/
+
+# Private dev handoff & memory files
+.codex-memory/
+HANDOFF.md
+PROGRESS.md
+TODO.md
+AGENTS.md

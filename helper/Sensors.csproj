@@ -1,0 +1,7 @@
+<Project Sdk="Microsoft.NET.Sdk">
+<PropertyGroup><TargetFramework>net8.0-windows</TargetFramework><OutputType>WinExe</OutputType><Version>1.2.1</Version><ImplicitUsings>enable</ImplicitUsings><Nullable>enable</Nullable><DebugType>none</DebugType><NuGetAudit>false</NuGetAudit><RestorePackagesWithLockFile>true</RestorePackagesWithLockFile></PropertyGroup>
+<ItemGroup><Compile Include="../src/Frame.cs" Link="Frame.cs"/><PackageReference Include="LibreHardwareMonitorLib" Version="[0.9.6]"/></ItemGroup>
+</Project>
+
+
+
