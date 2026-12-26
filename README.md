@@ -1,3 +1,4 @@
+<img width="2052" height="1311" alt="preview-dark" src="https://github.com/user-attachments/assets/a30660ad-749c-4130-8a78-0a980ec84c66" />
 <div align="center">
 
 # Axiom · 源节点
