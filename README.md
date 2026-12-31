@@ -58,8 +58,8 @@
 
 | 版本 / Edition | 文件名 / File | SHA-256 |
 | :--- | :--- | :--- |
-| **安装版 / Installer** | [`Axiom-v1.4.4-win-x64-Setup.exe`](https://github.com/Dunlebudore/Axiom/releases/download/v1.4.4/Axiom-v1.4.4-win-x64-Setup.exe) | `F9C820E26E12F00550506C567C996541089ADE9F0FD047F0A1CB50011590CAB1` |
-| **便携版 / Portable** | [`Axiom-v1.4.4-win-x64.zip`](https://github.com/Dunlebudore/Axiom/releases/download/v1.4.4/Axiom-v1.4.4-win-x64.zip) | `F1E61348BDF10CCDAEE1C2DA878526B44C6FB38B4C171C6FEBAF1B4B752BF37A` |
+| **安装版 / Installer** | [`Axiom-v1.4.4-win-x64-Setup.exe`](https://github.com/Dunlebudore/Axiom/releases/download/v1.4.4/Axiom-v1.4.4-win-x64-Setup.exe) | `0890CFDFCD62796A447CBECE818782F1D9C17E8FB4CBC5FCC2898EEE8306F04C` |
+| **便携版 / Portable** | [`Axiom-v1.4.4-win-x64.zip`](https://github.com/Dunlebudore/Axiom/releases/download/v1.4.4/Axiom-v1.4.4-win-x64.zip) | `B40CF33468AF4D8E5D20E2EAD47B034B6F1936D046BD03B297D7BC1F2DB191BB` |
 
 📎 [`SHA256SUMS.txt`](https://github.com/Dunlebudore/Axiom/releases/download/v1.4.4/SHA256SUMS.txt) · 📦 [发布页 / Release Page](https://github.com/Dunlebudore/Axiom/releases/tag/v1.4.4)
 
