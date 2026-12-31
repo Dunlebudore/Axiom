@@ -2,10 +2,10 @@
 
 # 源节点 · Axiom
 
-**免费的本地优先 Windows 桌面中枢，供个人使用 —— 仅提供安装包与便携版（`v1.4.3`）**  
-**A free, local-first Windows desktop hub for personal use — Binary-Only Release (`v1.4.3`)**
+**免费的本地优先 Windows 桌面中枢，供个人使用 —— 仅提供安装包与便携版（`v1.4.4`）**  
+**A free, local-first Windows desktop hub for personal use — Binary-Only Release (`v1.4.4`)**
 
-[![Release](https://img.shields.io/badge/Release-v1.4.3-2ea44f?style=flat-square)](https://github.com/Dunlebudore/Axiom/releases/tag/v1.4.3)
+[![Release](https://img.shields.io/badge/Release-v1.4.4-2ea44f?style=flat-square)](https://github.com/Dunlebudore/Axiom/releases/tag/v1.4.4)
 [![Platform](https://img.shields.io/badge/Platform-Windows%2010%2F11%20x64-0078D6?style=flat-square)](#下载与校验--downloads)
 [![Runtime](https://img.shields.io/badge/.NET%208%20Desktop%20Runtime-x64-512BD4?style=flat-square)](#下载与校验--downloads)
 [![Languages](https://img.shields.io/badge/Languages-9%20%7C%201287%20Keys-6f42c1?style=flat-square)](#中文介绍)
@@ -20,7 +20,7 @@
 ## 界面预览 / Screenshots
 
 <div align="center">
-  <img src="./docs/preview-focus-light.jpg" alt="源节点 Axiom v1.4.3 效率场景（白天模式）" width="100%" />
+  <img src="./docs/preview-focus-light.jpg" alt="源节点 Axiom v1.4.4 效率场景（白天模式）" width="100%" />
   <br />
   <sub>
     <b>效率场景 · 白天模式</b>：待办定时与周期重复、快捷启动、剪贴板历史、极简便签、常用短语、今日简报与顶栏硬件 / 原生外设电量<br />
@@ -31,11 +31,22 @@
 <br />
 
 <div align="center">
-  <img src="./docs/preview-relax-dark.jpg" alt="源节点 Axiom v1.4.3 休闲场景（黑夜模式）" width="100%" />
+  <img src="./docs/preview-relax-dark.jpg" alt="源节点 Axiom v1.4.4 休闲场景（黑夜模式）" width="100%" />
   <br />
   <sub>
     <b>休闲场景 · 黑夜模式</b>：Steam 游戏库与继续游玩、音频与混音、显示刷新率与 HDR、游戏准备实时网速双折线<br />
     <b>Relax & Gaming Scene · Dark Theme</b>: Steam Library & Continue Playing, Audio & Mixer, Refresh Rate & Inline HDR, Game Readiness Telemetry
+  </sub>
+</div>
+
+<br />
+
+<div align="center">
+  <img src="./docs/preview-palette-dark.jpg" alt="源节点 Axiom v1.4.4 快捷命令面板（黑夜模式）" width="100%" />
+  <br />
+  <sub>
+    <b>快捷命令面板 · 黑夜模式</b>：`w:` 运行中窗口秒切、`p:` Git 仓库与 Worktree 快跳、MRU 常用命令重启持久化与前缀提示条<br />
+    <b>Command Palette · Dark Theme</b>: `w:` Open Window Switcher, `p:` Git Repo & Worktree Quick Jump, Persistent MRU & Prefix Hint Bar
   </sub>
 </div>
 
@@ -47,10 +58,10 @@
 
 | 版本 / Edition | 文件名 / File | SHA-256 |
 | :--- | :--- | :--- |
-| **安装版 / Installer** | [`Axiom-v1.4.3-win-x64-Setup.exe`](https://github.com/Dunlebudore/Axiom/releases/download/v1.4.3/Axiom-v1.4.3-win-x64-Setup.exe) | `26306E9DACDF15A9CA381EBD9292206DFC21EAC477D436915A13C095E1901B0E` |
-| **便携版 / Portable** | [`Axiom-v1.4.3-win-x64.zip`](https://github.com/Dunlebudore/Axiom/releases/download/v1.4.3/Axiom-v1.4.3-win-x64.zip) | `D9927C45C342AFFD2B9AEE4CE67CEF90EA8A276ADC5D07E1B902A817FC02026D` |
+| **安装版 / Installer** | [`Axiom-v1.4.4-win-x64-Setup.exe`](https://github.com/Dunlebudore/Axiom/releases/download/v1.4.4/Axiom-v1.4.4-win-x64-Setup.exe) | `F9C820E26E12F00550506C567C996541089ADE9F0FD047F0A1CB50011590CAB1` |
+| **便携版 / Portable** | [`Axiom-v1.4.4-win-x64.zip`](https://github.com/Dunlebudore/Axiom/releases/download/v1.4.4/Axiom-v1.4.4-win-x64.zip) | `F1E61348BDF10CCDAEE1C2DA878526B44C6FB38B4C171C6FEBAF1B4B752BF37A` |
 
-📎 [`SHA256SUMS.txt`](https://github.com/Dunlebudore/Axiom/releases/download/v1.4.3/SHA256SUMS.txt) · 📦 [发布页 / Release Page](https://github.com/Dunlebudore/Axiom/releases/tag/v1.4.3)
+📎 [`SHA256SUMS.txt`](https://github.com/Dunlebudore/Axiom/releases/download/v1.4.4/SHA256SUMS.txt) · 📦 [发布页 / Release Page](https://github.com/Dunlebudore/Axiom/releases/tag/v1.4.4)
 
 * **安装 / 覆盖升级**：运行 `Setup.exe` 并选择原目录即可安装或升级；升级与默认卸载均完整保留 `data\` 配置与本地凭据。  
   **Install / Upgrade**: Run `Setup.exe` to install or upgrade in the same directory; upgrades and default uninstall preserve `data\` and local credentials.
@@ -71,6 +82,7 @@
 * **效率 / 休闲双场景与工作流闭环**：支持自定义布局、电源计划切换与按进程名安全最小化应用组；效率场景整合待办定时提醒与周期重复（日 / 周 / 月）、快捷启动坞、剪贴板历史、极简便签、常用短语、今日简报与离线 OCR 一键转待办。
 * **Steam 游戏库与中立加速探测**：本地只读解析 Steam 游戏库，提供「继续游玩」与全图标库弹窗、实时网速双折线及中立加速工具探测（含 **Watt Toolkit / Steam++**，无推荐排序或广告倾向）。
 * **开发者与生态守护**：工具箱新增 **Dev 雷达**（监听端口 4 秒两段式安全结束、异步 Git/Worktree 脉搏与目录选择器）、**Agent Sentinel**（未读徽标同步顶栏与迷你条悬停摘要、`[HH:mm]` 时间戳、清空与额度燃尽预警预设）、**SmartAudioGuard**（尊重手动切换非黑名单设备，阻断 HDMI/DP 劫持 + 满电拔线提醒预设），以及 **Seelen UI** 脱敏 `status.json` 桥接与游戏会话 HDR/平铺自动回滚。
+* **可靠软件内自动更新**：兼容提权硬件传感器（`Sensors.exe`）退出等待（免提权 Win32 轮询），更新出错后自动显示详细错误、递归清理 `.upgrade-*` 暂存目录并自动重新拉起旧版主程序防止丢失；更新弹窗支持按当前界面语言自动选段展示。
 * **并发防覆盖与 9 国语言**：所有核心配置统一采用原子条件写入与快照校验，杜绝外部修改导致的静默覆盖；内置 **9 国界面语言**（共 **1,287 个翻译键**零差异），零新增第三方 NuGet 依赖。
 
 ---
@@ -85,6 +97,7 @@
 * **Focus / Relax Dual Scenes & Productivity Loop**: Supports custom layouts, one-click Win32 power-plan switching, and safe process-name app minimizing; Focus mode brings together scheduled/recurring to-dos (daily/weekly/monthly), Quick Launch, Clipboard History, Scratchpad, Phrase snippets, Daily Brief, and offline OCR-to-Todo actions.
 * **Steam Library & Neutral Accelerator Detection**: Read-only local Steam library parsing with Continue Playing, a full-icon library window, live dual-line network throughput telemetry, and neutral local accelerator detection (including **Watt Toolkit / Steam++**) with zero promoted providers.
 * **Developer & Ecosystem Guards**: Quick Tools now includes **Dev Radar** (2-step 4s PID-reuse-safe port kill, async Git/worktree pulse & folder picker), **Agent Sentinel** (unread badges synced to top bar & mini-bar hover tooltip, `[HH:mm]` timestamps, Clear & quota alert presets), **SmartAudioGuard** (respects manual switches to non-ignored devices while blocking HDMI/DP hijacks + full-charge unplug presets), and a **Seelen UI** desensitized `status.json` bridge with automatic game-session HDR/tiling rollback.
+* **Resilient In-App Auto-Updater**: Cleanly waits on elevated hardware sensors (`Sensors.exe`) via unelevated Win32 polling, displays detailed diagnostics on failure, recursively cleans `.upgrade-*` staging folders, and automatically relaunches the intact previous executable; update notes auto-select by current UI language.
 * **Concurrency-Safe Storage & 9 Languages**: Atomic conditional writes and snapshot verification prevent silent external overwrites across stores; ships with **9 interface languages** sharing **1,287 translation keys** with zero diff and zero additional third-party NuGet dependencies.
 
 ---
