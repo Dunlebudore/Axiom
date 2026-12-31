@@ -1,75 +1,104 @@
-<img width="2052" height="1311" alt="preview-dark" src="https://github.com/user-attachments/assets/a30660ad-749c-4130-8a78-0a980ec84c66" />
 <div align="center">
 
-# Axiom · 源节点
+# 源节点 · Axiom
 
-**A free, local-first Windows desktop hub for personal use — Binary-Only Release (`v1.4.1`)**  
-**免费的本地优先 Windows 桌面中枢，供个人使用 —— 仅提供安装包与便携版**
+**免费的本地优先 Windows 桌面中枢，供个人使用 —— 仅提供安装包与便携版（`v1.4.1`）**  
+**A free, local-first Windows desktop hub for personal use — Binary-Only Release (`v1.4.1`)**
 
 [![Release](https://img.shields.io/badge/Release-v1.4.1-2ea44f?style=flat-square)](https://github.com/Dunlebudore/Axiom/releases/tag/v1.4.1)
-[![Platform](https://img.shields.io/badge/Platform-Windows%2010%2F11%20x64-0078D6?style=flat-square)](#downloads--下载)
-[![Runtime](https://img.shields.io/badge/.NET%208%20Desktop%20Runtime-x64-512BD4?style=flat-square)](#downloads--下载)
-[![Languages](https://img.shields.io/badge/Languages-9%20%7C%201245%20Keys-6f42c1?style=flat-square)](#highlights)
-[![License](https://img.shields.io/badge/License-All%20Rights%20Reserved-d73a49?style=flat-square)](#copyright--source-usage--版权与源码使用)
+[![Platform](https://img.shields.io/badge/Platform-Windows%2010%2F11%20x64-0078D6?style=flat-square)](#下载与校验--downloads)
+[![Runtime](https://img.shields.io/badge/.NET%208%20Desktop%20Runtime-x64-512BD4?style=flat-square)](#下载与校验--downloads)
+[![Languages](https://img.shields.io/badge/Languages-9%20%7C%201245%20Keys-6f42c1?style=flat-square)](#中文介绍)
+[![License](https://img.shields.io/badge/License-All%20Rights%20Reserved-d73a49?style=flat-square)](#版权与源码使用--copyright--source-usage)
 
-[English](#highlights) · [简体中文](#源节点--axiom-141) · [Downloads / 下载](#downloads--下载) · [License / 许可声明](./LICENSE)
+[界面预览 / Screenshots](#界面预览--screenshots) · [下载与校验 / Downloads](#下载与校验--downloads) · [中文介绍](#中文介绍) · [English](#english) · [版权与许可 / License](#版权与源码使用--copyright--source-usage)
 
 </div>
 
 ---
 
-## Downloads / 下载
+## 界面预览 / Screenshots
 
-> **Requirements / 运行环境**：Windows 10 / 11 (x64) · `.NET 8 Desktop Runtime (x64)`
+<div align="center">
+  <img src="./docs/preview-focus-light.jpg" alt="源节点 Axiom v1.4.1 效率场景（白天模式）" width="100%" />
+  <br />
+  <sub>
+    <b>效率场景 · 白天模式</b>：待办定时与周期重复、快捷启动、剪贴板历史、极简便签、常用短语、今日简报与顶栏硬件 / 原生外设电量<br />
+    <b>Focus Scene · Light Theme</b>: Recurring To-Dos, Quick Launch, Clipboard History, Scratchpad, Phrases, Daily Brief & Native Hardware / Peripheral Bar
+  </sub>
+</div>
 
-| Edition / 版本 | File / 文件名 | SHA-256 |
+<br />
+
+<div align="center">
+  <img src="./docs/preview-relax-dark.jpg" alt="源节点 Axiom v1.4.1 休闲场景（黑夜模式）" width="100%" />
+  <br />
+  <sub>
+    <b>休闲场景 · 黑夜模式</b>：Steam 游戏库与继续游玩、音频与混音、显示刷新率与 HDR、游戏准备实时网速双折线<br />
+    <b>Relax & Gaming Scene · Dark Theme</b>: Steam Library & Continue Playing, Audio & Mixer, Refresh Rate & Inline HDR, Game Readiness Telemetry
+  </sub>
+</div>
+
+---
+
+## 下载与校验 / Downloads
+
+> **运行环境 / Requirements**：Windows 10 / 11 (x64) · `Microsoft .NET 8 Desktop Runtime (x64)`
+
+| 版本 / Edition | 文件名 / File | SHA-256 |
 | :--- | :--- | :--- |
-| **Installer / 安装版** | [`Axiom-v1.4.1-win-x64-Setup.exe`](https://github.com/Dunlebudore/Axiom/releases/download/v1.4.1/Axiom-v1.4.1-win-x64-Setup.exe) | `4B11838E9A7E52406AD3086E669FD78735C5134B1102A5B6E3324F09A8C2B9BC` |
-| **Portable / 便携版** | [`Axiom-v1.4.1-win-x64.zip`](https://github.com/Dunlebudore/Axiom/releases/download/v1.4.1/Axiom-v1.4.1-win-x64.zip) | `E4BCE34DBA6FFF4A7F936E0881C1D8AFCAE9B66227D25F1EDA6675269EAFFC35` |
+| **安装版 / Installer** | [`Axiom-v1.4.1-win-x64-Setup.exe`](https://github.com/Dunlebudore/Axiom/releases/download/v1.4.1/Axiom-v1.4.1-win-x64-Setup.exe) | `4B11838E9A7E52406AD3086E669FD78735C5134B1102A5B6E3324F09A8C2B9BC` |
+| **便携版 / Portable** | [`Axiom-v1.4.1-win-x64.zip`](https://github.com/Dunlebudore/Axiom/releases/download/v1.4.1/Axiom-v1.4.1-win-x64.zip) | `E4BCE34DBA6FFF4A7F936E0881C1D8AFCAE9B66227D25F1EDA6675269EAFFC35` |
 
-📎 [`SHA256SUMS.txt`](https://github.com/Dunlebudore/Axiom/releases/download/v1.4.1/SHA256SUMS.txt) · 📦 [Release Page / 发布页](https://github.com/Dunlebudore/Axiom/releases/tag/v1.4.1)
+📎 [`SHA256SUMS.txt`](https://github.com/Dunlebudore/Axiom/releases/download/v1.4.1/SHA256SUMS.txt) · 📦 [发布页 / Release Page](https://github.com/Dunlebudore/Axiom/releases/tag/v1.4.1)
 
-* **Install / Upgrade**: Run `Setup.exe` to install or upgrade in the same directory. Upgrades preserve `data\` and local credentials.
-* **Portable**: Extract the entire ZIP archive and run `app\Hub.exe`.
-* **Security Note**: Unsigned builds may trigger Windows SmartScreen. Verify the SHA-256 checksum (`Get-FileHash <file> -Algorithm SHA256`) before launching.
-
----
-
-## Highlights
-
-* **Quick Recall, Command Palette & Mini Status Bar**: Press `Alt + Space` to summon Axiom, `Alt + K` (or in-window `Ctrl + K`) to launch the global Command Palette, and toggle the floating Mini Status Bar (including a **Seelen UI compact mode**) with DWM 4-edge auto-docking.
-* **Built-In Native Wireless Peripheral Battery**: Direct, driver-free Win32 HID (**Razer / Logitech HID++ 2.0**) and pure Win32 **BLE GATT** (`0x180F` / `0x2A19`) battery telemetry synced live to the top-right device chip—with zero GPL code bundled.
-* **Anti-Jitter Telemetry & Inline HDR**: Fixed-width `CPU`, `GPU`, and `RAM` readings paired with refresh rate and an inline `HDR` switch *(requires a compatible display)*.
-* **Scenes, Workflows & Recurring To-Dos**: Switch scenes with one-click Win32 power-plan changes and safe app minimizing; manage daily/weekly/monthly recurring to-dos alongside the Clipboard / Scratchpad / Phrase / Offline OCR-to-Todo loop.
-* **Developer & Ecosystem Guards**: Built-in **Agent Sentinel**, **Dev Radar** (local TCP port & Git worktree overview), **SmartAudioGuard** (anti-HDMI/DP audio hijack + full-charge battery guard), and **Seelen UI** desensitized `status.json` bridge with Game HDR transaction rollback.
-* **Concurrency-Safe Local Storage & 9 Languages**: Atomic conditional writes prevent silent external overwrites across stores; 9 interface languages share **1,245 translation keys** with zero extra third-party NuGet dependencies.
+* **安装 / 覆盖升级**：运行 `Setup.exe` 并选择原目录即可安装或升级；升级与默认卸载均完整保留 `data\` 配置与本地凭据。  
+  **Install / Upgrade**: Run `Setup.exe` to install or upgrade in the same directory; upgrades and default uninstall preserve `data\` and local credentials.
+* **绿色便携版**：将 ZIP 压缩包完整解压后运行 `app\Hub.exe`。  
+  **Portable**: Extract the entire ZIP archive and run `app\Hub.exe`.
+* **安全提示**：未签名程序可能触发 Windows SmartScreen，运行前请使用 `Get-FileHash <文件名> -Algorithm SHA256` 核对上方校验值。  
+  **Security Note**: Unsigned builds may trigger Windows SmartScreen; verify the SHA-256 checksum (`Get-FileHash <file> -Algorithm SHA256`) before launching.
 
 ---
 
-## 源节点 · Axiom 1.4.1
+## 中文介绍
 
-免费的本地优先 Windows 桌面中枢，供个人使用，仅提供安装包与便携版。
+**源节点 · Axiom** 是一款免费、克制、本地优先的 Windows 桌面效率与游戏辅助中枢（免提权 `asInvoker` 运行，零广告、零遥测）。
 
-* **安装与便携说明**：适用于 Windows 10/11 x64，需 `.NET 8 桌面运行时 (x64)`。安装版请选择原目录覆盖升级，完整保留 `data\` 与本地凭据；便携版请完整解压后运行 `app\Hub.exe`。未签名程序可能触发 Windows SmartScreen，请先核对上方 SHA-256 校验值。
-* **一键呼出、命令面板与迷你状态条**：`Alt + Space` 随时呼出主窗，`Alt + K`（窗内 `Ctrl + K`）打开全局命令面板；桌面迷你悬浮状态条支持 **Seelen UI 精简模式** 并搭配 DWM 四边自动贴边收起。
+* **一键呼出、命令面板与迷你状态条**：按 `Alt + Space` 随时呼出主窗，按 `Alt + K`（窗内 `Ctrl + K`）打开全局快捷命令面板；桌面迷你悬浮状态条支持 **Seelen UI 友好精简模式**，搭配基于 `DWMWA_EXTENDED_FRAME_BOUNDS` 的四边贴边自动收起与全屏免打扰。
 * **原生无线外设电量（免外部驱动）**：内置纯原生 Win32 HID（**Razer / Logitech HID++ 2.0**）与纯 Win32 **BLE GATT**（`0x180F` / `0x2A19`）电量直读，与右上角设备芯片实时联动，不捆绑任何 GPL 代码。
-* **防抖监控顶栏与 HDR 直控**：定宽数字展示 `CPU`、`GPU`、内存、刷新率与内联 `HDR` 开关*（HDR 需显示器支持）*。
-* **场景工作流与效率闭环**：支持电源计划切换与按进程名安全最小化应用组；内置待办定时提醒与周期重复（日 / 周 / 月），打通剪贴板 / 草稿 / 短语 / 离线 OCR 转待办闭环。
-* **开发者与生态守护**：内置 **Agent Sentinel**、**Dev Radar**（本地端口雷达与 Git Worktree 概览）、**SmartAudioGuard**（防 HDMI/DP 抢占与满电拔线提醒）及 **Seelen UI** 脱敏 `status.json` 桥接与游戏 HDR 事务回滚。
-* **数据安全与 9 国语言**：全配置采用原子条件写入防外部覆盖；内置 9 种界面语言，共 **1,245 个翻译键**，免提权（`asInvoker`）运行。
+* **防抖监控顶栏与内联 HDR 直控**：定宽数字展示 `CPU`、`GPU` 与内存，消除数值变化时的抖动与折行；同列整合显示器刷新率与内联 `HDR` 开关*（HDR 需显示器支持）*，并支持音频输出快捷切换与混音。
+* **效率 / 休闲双场景与工作流闭环**：支持自定义布局、电源计划切换与按进程名安全最小化应用组；效率场景整合待办定时提醒与周期重复（日 / 周 / 月）、快捷启动坞、剪贴板历史、极简便签、常用短语、今日简报与离线 OCR 一键转待办。
+* **Steam 游戏库与中立加速探测**：本地只读解析 Steam 游戏库，提供「继续游玩」与全图标库弹窗、实时网速双折线及中立加速工具探测（含 **Watt Toolkit / Steam++**，无推荐排序或广告倾向）。
+* **开发者与生态守护**：内置 **Agent Sentinel**（事件监控与额度预警）、**Dev Radar**（本地 TCP 端口雷达与 Git Worktree 概览）、**SmartAudioGuard**（防 HDMI/DP 音频劫持与外设满电拔线提醒），以及 **Seelen UI** 脱敏 `status.json` 桥接与游戏 HDR 事务回滚。
+* **并发防覆盖与 9 国语言**：所有核心配置统一采用原子条件写入与快照校验，杜绝外部修改导致的静默覆盖；内置 **9 国界面语言**（共 **1,245 个翻译键**零差异），零新增第三方 NuGet 依赖。
 
 ---
 
-## Copyright & Source Usage / 版权与源码使用
+## English
+
+**Axiom (源节点)** is a free, restrained, local-first Windows desktop hub for everyday productivity and gaming (runs unelevated as `asInvoker`, zero ads, zero telemetry).
+
+* **Quick Recall, Command Palette & Mini Status Bar**: Press `Alt + Space` to summon the main window and `Alt + K` (or in-window `Ctrl + K`) to open the global Command Palette; toggle the floating desktop Mini Status Bar (including a **Seelen UI compact mode**) with DWM 4-edge auto-docking (`DWMWA_EXTENDED_FRAME_BOUNDS`) and true fullscreen quiet detection.
+* **Built-In Native Wireless Peripheral Battery (Driver-Free)**: Direct native Win32 HID (**Razer / Logitech HID++ 2.0**) and pure Win32 **BLE GATT** (`0x180F` / `0x2A19`) battery telemetry synced live to the top-right device chip—with zero GPL code bundled.
+* **Anti-Jitter Telemetry Bar & Inline HDR**: Fixed-width `CPU`, `GPU`, and `RAM` readouts eliminate shifting and wrapping; paired inline with monitor refresh rate, an `HDR` toggle *(requires a compatible display)*, quick audio output switching, and per-app mixing.
+* **Focus / Relax Dual Scenes & Productivity Loop**: Supports custom layouts, one-click Win32 power-plan switching, and safe process-name app minimizing; Focus mode brings together scheduled/recurring to-dos (daily/weekly/monthly), Quick Launch, Clipboard History, Scratchpad, Phrase snippets, Daily Brief, and offline OCR-to-Todo actions.
+* **Steam Library & Neutral Accelerator Detection**: Read-only local Steam library parsing with Continue Playing, a full-icon library window, live dual-line network throughput telemetry, and neutral local accelerator detection (including **Watt Toolkit / Steam++**) with zero promoted providers.
+* **Developer & Ecosystem Guards**: Includes **Agent Sentinel** (event monitoring and quota alerts), **Dev Radar** (local TCP port radar & Git worktree overview), **SmartAudioGuard** (anti-HDMI/DP audio hijack + full-charge unplug reminders), and a **Seelen UI** desensitized `status.json` bridge with Game HDR transaction rollback.
+* **Concurrency-Safe Storage & 9 Languages**: Atomic conditional writes and snapshot verification prevent silent external overwrites across stores; ships with **9 interface languages** sharing **1,245 translation keys** with zero diff and zero additional third-party NuGet dependencies.
+
+---
+
+## 版权与源码使用 / Copyright & Source Usage
 
 **Copyright (c) 2026 Dunlebudore. All Rights Reserved.**
 
-Hosting on GitHub does **not** grant an open-source license. This release provides no source code and grants no permission to quote, copy, redistribute, or reuse the author's code or assets without explicit written consent. See [`LICENSE`](./LICENSE) for details.
-
 **上传至 GitHub 不等于开放源码。** 本版本不提供源代码；未经作者明确书面同意，禁止引用、复制、再分发或复用作者的源码及资源。详见 [`LICENSE`](./LICENSE)。
+
+Hosting on GitHub does **not** grant an open-source license. This release provides no source code and grants no permission to quote, copy, redistribute, or reuse the author's code or assets without explicit written consent. See [`LICENSE`](./LICENSE) for details.
 
 ---
 
 <div align="center">
-  <sub>Feedback & Bug Reports / 反馈与建议：<a href="https://github.com/Dunlebudore/Axiom/issues">GitHub Issues</a></sub>
+  <sub>反馈与建议 / Feedback & Bug Reports：<a href="https://github.com/Dunlebudore/Axiom/issues">GitHub Issues</a></sub>
 </div>
