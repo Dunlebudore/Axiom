@@ -2,13 +2,13 @@
 
 # 源节点 · Axiom
 
-**免费的本地优先 Windows 桌面中枢，供个人使用 —— 仅提供安装包与便携版（`v1.4.4`）**  
-**A free, local-first Windows desktop hub for personal use — Binary-Only Release (`v1.4.4`)**
+**免费的本地优先 Windows 桌面中枢，供个人使用 —— 仅提供安装包与便携版（`v1.4.5`）**  
+**A free, local-first Windows desktop hub for personal use — Binary-Only Release (`v1.4.5`)**
 
-[![Release](https://img.shields.io/badge/Release-v1.4.4-2ea44f?style=flat-square)](https://github.com/Dunlebudore/Axiom/releases/tag/v1.4.4)
+[![Release](https://img.shields.io/badge/Release-v1.4.5-2ea44f?style=flat-square)](https://github.com/Dunlebudore/Axiom/releases/tag/v1.4.5)
 [![Platform](https://img.shields.io/badge/Platform-Windows%2010%2F11%20x64-0078D6?style=flat-square)](#下载与校验--downloads)
-[![Runtime](https://img.shields.io/badge/.NET%208%20Desktop%20Runtime-x64-512BD4?style=flat-square)](#下载与校验--downloads)
-[![Languages](https://img.shields.io/badge/Languages-9%20%7C%201287%20Keys-6f42c1?style=flat-square)](#中文介绍)
+[![Runtime](https://img.shields.io/badge/.NET%208%20Desktop%20Runtime-Bundled%20in%20Standalone-512BD4?style=flat-square)](#下载与校验--downloads)
+[![Languages](https://img.shields.io/badge/Languages-9%20%7C%201338%20Keys-6f42c1?style=flat-square)](#中文介绍)
 [![License](https://img.shields.io/badge/License-All%20Rights%20Reserved-d73a49?style=flat-square)](#版权与源码使用--copyright--source-usage)
 
 [界面预览 / Screenshots](#界面预览--screenshots) · [下载与校验 / Downloads](#下载与校验--downloads) · [中文介绍](#中文介绍) · [English](#english) · [版权与许可 / License](#版权与源码使用--copyright--source-usage)
@@ -20,18 +20,18 @@
 ## 界面预览 / Screenshots
 
 <div align="center">
-  <img src="./docs/preview-focus-light.jpg" alt="源节点 Axiom v1.4.4 效率场景（白天模式）" width="100%" />
+  <img src="./docs/preview-focus-light.jpg" alt="源节点 Axiom 效率场景（白天模式）" width="100%" />
   <br />
   <sub>
-    <b>效率场景 · 白天模式</b>：待办定时与周期重复、快捷启动、剪贴板历史、极简便签、常用短语、今日简报与顶栏硬件 / 原生外设电量<br />
-    <b>Focus Scene · Light Theme</b>: Recurring To-Dos, Quick Launch, Clipboard History, Scratchpad, Phrases, Daily Brief & Native Hardware / Peripheral Bar
+    <b>效率场景 · 白天模式</b>：待办定时与周期重复、番茄钟动态沙漏、邮件、快捷启动、剪贴板历史、极简便签、常用短语、今日简报与顶栏硬件 / 原生外设电量<br />
+    <b>Focus Scene · Light Theme</b>: Recurring To-Dos, Animated Hourglass Pomodoro, Mail, Quick Launch, Clipboard History, Scratchpad, Phrases, Daily Brief & Native Hardware / Peripheral Bar
   </sub>
 </div>
 
 <br />
 
 <div align="center">
-  <img src="./docs/preview-relax-dark.jpg" alt="源节点 Axiom v1.4.4 休闲场景（黑夜模式）" width="100%" />
+  <img src="./docs/preview-relax-dark.jpg" alt="源节点 Axiom 休闲场景（黑夜模式）" width="100%" />
   <br />
   <sub>
     <b>休闲场景 · 黑夜模式</b>：Steam 游戏库与继续游玩、音频与混音、显示刷新率与 HDR、游戏准备实时网速双折线<br />
@@ -42,11 +42,11 @@
 <br />
 
 <div align="center">
-  <img src="./docs/preview-palette-dark.jpg" alt="源节点 Axiom v1.4.4 快捷命令面板（黑夜模式）" width="100%" />
+  <img src="./docs/preview-palette-dark.jpg" alt="源节点 Axiom 快捷命令面板（黑夜模式）" width="100%" />
   <br />
   <sub>
-    <b>快捷命令面板 · 黑夜模式</b>：`w:` 运行中窗口秒切、`p:` Git 仓库与 Worktree 快跳、MRU 常用命令重启持久化与前缀提示条<br />
-    <b>Command Palette · Dark Theme</b>: `w:` Open Window Switcher, `p:` Git Repo & Worktree Quick Jump, Persistent MRU & Prefix Hint Bar
+    <b>快捷命令面板 · 黑夜模式</b>：`w:` 运行中窗口秒切、`p:` Git 仓库与 Worktree 快跳、词首缩写模糊匹配与副动作胶囊<br />
+    <b>Command Palette · Dark Theme</b>: `w:` Open Window Switcher, `p:` Git Repo & Worktree Quick Jump, Initials/Subsequence Fuzzy Match & Secondary Actions
   </sub>
 </div>
 
@@ -54,21 +54,22 @@
 
 ## 下载与校验 / Downloads
 
-> **运行环境 / Requirements**：Windows 10 / 11 (x64) · `Microsoft .NET 8 Desktop Runtime (x64)`
+> **怎么选？/ Which Download Should I Choose?**
+> - **第一次安装 / 不确定电脑有没有 .NET 8**：请下 **独立免环境包 `Standalone.zip`（约 60.3 MB）**，解压后双击 `一键安装 Axiom (首次安装点我).cmd` 全自动离线补齐微软官方运行时并安装。
+> - **非首次用户 / 已有 .NET 8 环境**：请下 **轻量安装包 `Setup.exe`（约 5.5 MB）**，体积小巧下载快；若缺运行时会自动弹微软官方下载引导。
 
-| 版本 / Edition | 文件名 / File | SHA-256 |
-| :--- | :--- | :--- |
-| **安装版 / Installer** | [`Axiom-v1.4.4-win-x64-Setup.exe`](https://github.com/Dunlebudore/Axiom/releases/download/v1.4.4/Axiom-v1.4.4-win-x64-Setup.exe) | `0890CFDFCD62796A447CBECE818782F1D9C17E8FB4CBC5FCC2898EEE8306F04C` |
-| **便携版 / Portable** | [`Axiom-v1.4.4-win-x64.zip`](https://github.com/Dunlebudore/Axiom/releases/download/v1.4.4/Axiom-v1.4.4-win-x64.zip) | `B40CF33468AF4D8E5D20E2EAD47B034B6F1936D046BD03B297D7BC1F2DB191BB` |
+| 版本 / Edition | 文件名 / File | 大小 / Size | 推荐人群 / Recommendation | SHA-256 |
+| :--- | :--- | ---: | :--- | :--- |
+| **独立免环境包（推荐首次安装）** | [`Axiom-v1.4.5-win-x64-Standalone.zip`](https://github.com/Dunlebudore/Axiom/releases/download/v1.4.5/Axiom-v1.4.5-win-x64-Standalone.zip) | 60.3 MB | 首次安装 / 无 .NET 8 环境（内置微软官方签名运行时） | `E01A7BA4851EEAE7D94CEBF9F3D1C92B14C8610F665144AD4C9ABD678B34F7B5` |
+| **轻量安装版（非首次/升级）** | [`Axiom-v1.4.5-win-x64-Setup.exe`](https://github.com/Dunlebudore/Axiom/releases/download/v1.4.5/Axiom-v1.4.5-win-x64-Setup.exe) | 5.5 MB | 已有 .NET 8 环境 / 覆盖升级（兼容软件内自动更新） | `21CF78BCC9865733FCC7431078056F2090F9C1384C00160AE93580BEF8D6EF7B` |
+| **绿色便携版 / Portable** | [`Axiom-v1.4.5-win-x64.zip`](https://github.com/Dunlebudore/Axiom/releases/download/v1.4.5/Axiom-v1.4.5-win-x64.zip) | 4.1 MB | 解压即用、数据随目录存放（需本机已有 .NET 8） | `4A95DFE4AC38E11DD4697940DA6372ED2998F0424DB4EB03600F003A8FC821F2` |
 
-📎 [`SHA256SUMS.txt`](https://github.com/Dunlebudore/Axiom/releases/download/v1.4.4/SHA256SUMS.txt) · 📦 [发布页 / Release Page](https://github.com/Dunlebudore/Axiom/releases/tag/v1.4.4)
+📎 [`SHA256SUMS.txt`](https://github.com/Dunlebudore/Axiom/releases/download/v1.4.5/SHA256SUMS.txt) · 📦 [发布页 / Release Page](https://github.com/Dunlebudore/Axiom/releases/tag/v1.4.5)
 
-* **安装 / 覆盖升级**：运行 `Setup.exe` 并选择原目录即可安装或升级；升级与默认卸载均完整保留 `data\` 配置与本地凭据。  
-  **Install / Upgrade**: Run `Setup.exe` to install or upgrade in the same directory; upgrades and default uninstall preserve `data\` and local credentials.
-* **绿色便携版**：将 ZIP 压缩包完整解压后运行 `app\Hub.exe`。  
-  **Portable**: Extract the entire ZIP archive and run `app\Hub.exe`.
-* **安全提示**：未签名程序可能触发 Windows SmartScreen，运行前请使用 `Get-FileHash <文件名> -Algorithm SHA256` 核对上方校验值。  
-  **Security Note**: Unsigned builds may trigger Windows SmartScreen; verify the SHA-256 checksum (`Get-FileHash <file> -Algorithm SHA256`) before launching.
+* **安装 / 覆盖升级**：运行 `Setup.exe`（或 `Standalone.zip` 解压后的一键安装脚本）并选择原目录即可安装或升级；升级与默认卸载均完整保留 `data\` 配置与本地凭据。  
+  **Install / Upgrade**: Run `Setup.exe` (or the one-click launcher inside `Standalone.zip`) in the same directory; upgrades and default uninstall preserve `data\` and local credentials.
+* **安全提示**：未签名程序可能触发 Windows SmartScreen，点击「**更多信息**」→「**仍要运行**」即可；运行前可使用 `Get-FileHash <文件名> -Algorithm SHA256` 核对上方校验值。  
+  **Security Note**: Unsigned builds may trigger Windows SmartScreen (**More info → Run anyway**); verify the SHA-256 checksum before launching.
 
 ---
 
@@ -76,14 +77,13 @@
 
 **源节点 · Axiom** 是一款免费、克制、本地优先的 Windows 桌面效率与游戏辅助中枢（免提权 `asInvoker` 运行，零广告、零遥测）。
 
-* **一键呼出、命令面板与迷你状态条**：按 `Alt + Space` 随时呼出主窗，按 `Alt + K`（窗内 `Ctrl + K`）打开全局快捷命令面板——支持 **`w:` 运行中窗口秒切**、**`p:` Git 仓库与 Worktree 快跳**、**MRU 常用命令重启持久化**、`150ms` 防抖异步 `f:` Everything 秒搜、`=` 即时计算/单位换算（回车复制）与前缀提示条；桌面迷你悬浮状态条支持 **Seelen UI 友好精简模式**，搭配基于 `DWMWA_EXTENDED_FRAME_BOUNDS` 的四边贴边自动收起与全屏免打扰。
-* **原生无线外设电量（免外部驱动）**：内置纯原生 Win32 HID（**Razer / Logitech HID++ 2.0**）与纯 Win32 **BLE GATT**（`0x180F` / `0x2A19`）电量直读，与右上角设备芯片实时联动，不捆绑任何 GPL 代码。
-* **防抖监控顶栏与内联 HDR 直控**：定宽数字展示 `CPU`、`GPU` 与内存，消除数值变化时的抖动与折行；同列整合显示器刷新率与内联 `HDR` 开关*（HDR 需显示器支持）*，并支持音频输出快捷切换与混音。
-* **效率 / 休闲双场景与工作流闭环**：支持自定义布局、电源计划切换与按进程名安全最小化应用组；效率场景整合待办定时提醒与周期重复（日 / 周 / 月）、快捷启动坞、剪贴板历史、极简便签、常用短语、今日简报与离线 OCR 一键转待办。
-* **Steam 游戏库与中立加速探测**：本地只读解析 Steam 游戏库，提供「继续游玩」与全图标库弹窗、实时网速双折线及中立加速工具探测（含 **Watt Toolkit / Steam++**，无推荐排序或广告倾向）。
-* **开发者与生态守护**：工具箱新增 **Dev 雷达**（监听端口 4 秒两段式安全结束、异步 Git/Worktree 脉搏与目录选择器）、**Agent Sentinel**（未读徽标同步顶栏与迷你条悬停摘要、`[HH:mm]` 时间戳、清空与额度燃尽预警预设）、**SmartAudioGuard**（尊重手动切换非黑名单设备，阻断 HDMI/DP 劫持 + 满电拔线提醒预设），以及 **Seelen UI** 脱敏 `status.json` 桥接与游戏会话 HDR/平铺自动回滚。
-* **可靠软件内自动更新**：兼容提权硬件传感器（`Sensors.exe`）退出等待（免提权 Win32 轮询），更新出错后自动显示详细错误、递归清理 `.upgrade-*` 暂存目录并自动重新拉起旧版主程序防止丢失；更新弹窗支持按当前界面语言自动选段展示。
-* **并发防覆盖与 9 国语言**：所有核心配置统一采用原子条件写入与快照校验，杜绝外部修改导致的静默覆盖；内置 **9 国界面语言**（共 **1,287 个翻译键**零差异），零新增第三方 NuGet 依赖。
+* **一键呼出、命令面板与迷你状态条**：按 `Alt + Space` 随时呼出主窗，按 `Alt + K`（窗内 `Ctrl + K`）打开全局快捷命令面板——支持词首缩写/模糊排序、**`w:` 运行中窗口秒切与最小化/置顶/安全关闭**、**`p:` Git 仓库与 Worktree 快跳及终端/IDE 启动**、**MRU 常用命令重启持久化**、`150ms` 防抖异步 `f:` Everything 秒搜、`=` 即时计算/单位换算；桌面迷你悬浮状态条支持 **Seelen UI 友好精简模式**与自定义显示字段，搭配四边贴边自动收起与全屏免打扰。
+* **AI 多模型本地探查与官方重置雷达**：AI 额度弹窗统一精简为「**本地多模型探查**」（零凭据只读聚合 Codex 多桶、Antigravity、Claude 本地统计及 `data\quota-sources\*.json`）与「**API 接口查询**」双模式，旧版自定义路径收入可折叠高级项；内置 **Radar Ultra 官方重置雷达**（`https://radarultra.com/zh-hans`），打开即刷新、条目左对齐，结合双引擎重置预警与统一哨兵筛选（全部 / 告警 / 完成）。
+* **自由拖拽排版与视觉打磨**：效率页默认将**番茄钟**（新增动态旋转矢量沙漏与无边框圆角进度条）与**邮件**上移至首屏；顶栏新增「**拖拽排版**」按钮，支持自由拖拽排序、移至左列 / 右列或切换通栏全宽，单列为空时另一列自动铺满自适应，编辑弹窗同步提供 `[自动|左列|右列|通栏]` 位置切换。
+* **原生无线外设与手柄电量**：内置纯原生 Win32 HID（**Razer / Logitech HID++ 2.0**）与纯 Win32 **BLE GATT**（`0x180F` / `0x2A19`）直读，并增强 Windows 蓝牙与 XInput 手柄（含 GameSir 盖世小鸡）识别；顶部外设条智能优先展示主力设备与低电量设备，当接收器不上报电量百分比时诚实显示「已连」而不误报 `0%`。
+* **Steam 游戏库、Dev 雷达与生态守护**：本地只读解析 Steam 游戏库，提供「继续游玩」与实时网速双折线；工具箱含 **Dev 雷达**（端口分类过滤、复制 URL、仓库终端与 4 秒安全结束）、**SmartAudioGuard** 与 **Seelen UI** 脱敏 `status.json` 桥接。
+* **可靠自动更新与启动兜底**：兼容提权 `Sensors.exe` 安全退出等待与失败自恢复；`Hub.exe` 若误以管理员身份或移出 `app\` 启动会弹出友好提示，启动异常自动写入 `data\startup-crash.log`。
+* **并发防覆盖与 9 国语言**：核心配置原子条件写入与快照校验；内置 **9 国界面语言**（共 **1,338 个翻译键**零差异），零新增第三方 NuGet 依赖。
 
 ---
 
@@ -91,14 +91,13 @@
 
 **Axiom (源节点)** is a free, restrained, local-first Windows desktop hub for everyday productivity and gaming (runs unelevated as `asInvoker`, zero ads, zero telemetry).
 
-* **Quick Recall, Command Palette & Mini Status Bar**: Press `Alt + Space` to summon the main window and `Alt + K` (or in-window `Ctrl + K`) to open the global Command Palette — featuring **`w:` open window switching**, **`p:` Git repo/worktree quick jump**, **persistent MRU across restarts**, `150ms` debounced async `f:` Everything search, `=` quick calculator & unit converter (Enter copies result), and a subtle prefix hint bar; toggle the floating desktop Mini Status Bar (including a **Seelen UI compact mode**) with DWM 4-edge auto-docking (`DWMWA_EXTENDED_FRAME_BOUNDS`) and true fullscreen quiet detection.
-* **Built-In Native Wireless Peripheral Battery (Driver-Free)**: Direct native Win32 HID (**Razer / Logitech HID++ 2.0**) and pure Win32 **BLE GATT** (`0x180F` / `0x2A19`) battery telemetry synced live to the top-right device chip—with zero GPL code bundled.
-* **Anti-Jitter Telemetry Bar & Inline HDR**: Fixed-width `CPU`, `GPU`, and `RAM` readouts eliminate shifting and wrapping; paired inline with monitor refresh rate, an `HDR` toggle *(requires a compatible display)*, quick audio output switching, and per-app mixing.
-* **Focus / Relax Dual Scenes & Productivity Loop**: Supports custom layouts, one-click Win32 power-plan switching, and safe process-name app minimizing; Focus mode brings together scheduled/recurring to-dos (daily/weekly/monthly), Quick Launch, Clipboard History, Scratchpad, Phrase snippets, Daily Brief, and offline OCR-to-Todo actions.
-* **Steam Library & Neutral Accelerator Detection**: Read-only local Steam library parsing with Continue Playing, a full-icon library window, live dual-line network throughput telemetry, and neutral local accelerator detection (including **Watt Toolkit / Steam++**) with zero promoted providers.
-* **Developer & Ecosystem Guards**: Quick Tools now includes **Dev Radar** (2-step 4s PID-reuse-safe port kill, async Git/worktree pulse & folder picker), **Agent Sentinel** (unread badges synced to top bar & mini-bar hover tooltip, `[HH:mm]` timestamps, Clear & quota alert presets), **SmartAudioGuard** (respects manual switches to non-ignored devices while blocking HDMI/DP hijacks + full-charge unplug presets), and a **Seelen UI** desensitized `status.json` bridge with automatic game-session HDR/tiling rollback.
-* **Resilient In-App Auto-Updater**: Cleanly waits on elevated hardware sensors (`Sensors.exe`) via unelevated Win32 polling, displays detailed diagnostics on failure, recursively cleans `.upgrade-*` staging folders, and automatically relaunches the intact previous executable; update notes auto-select by current UI language.
-* **Concurrency-Safe Storage & 9 Languages**: Atomic conditional writes and snapshot verification prevent silent external overwrites across stores; ships with **9 interface languages** sharing **1,287 translation keys** with zero diff and zero additional third-party NuGet dependencies.
+* **Quick Recall, Command Palette & Mini Status Bar**: Press `Alt + Space` to summon the main window and `Alt + K` (or in-window `Ctrl + K`) for the global Command Palette — initials/subsequence fuzzy matching, **`w:` open window switching & minimize/topmost/safe close**, **`p:` Git repo/worktree jump & terminal/IDE launch**, persistent MRU, async `f:` Everything search, and `=` calculator/unit converter. Floating Mini Status Bar supports custom visible fields, Seelen UI compact mode, DWM 4-edge auto-docking, and fullscreen quiet detection.
+* **AI Multi-Model Local Probe & Official Reset Radar**: Consolidated AI Quota popup offers **Local Multi-Model Probe** (zero-credential aggregation of Codex buckets, Antigravity, Claude stats, and `data\quota-sources\*.json`) and **API Query** modes, plus **Radar Ultra** (`https://radarultra.com/zh-hans`) with left-aligned entries, auto-refresh on open, dual-engine reset alerts, and Agent Sentinel filtering.
+* **Free Drag-and-Drop Layout & Polish**: **Pomodoro** (with animated spinning vector hourglass and borderless rounded progress bars) and **Mail** moved to the first screen; toggle **Arrange** mode to drag cards, move left/right, or span full width with automatic empty-column stretching.
+* **Native Peripheral & Gamepad Battery**: Driver-free Win32 HID (**Razer / Logitech HID++ 2.0**) and **BLE GATT** battery telemetry plus Windows Bluetooth & XInput gamepad detection (e.g., GameSir), honestly showing `Conn.` when receivers do not report percentage.
+* **Steam Library, Dev Radar & Guards**: Read-only local Steam library parsing, dual-line network telemetry, Dev Radar (filters, copy URL, repo terminal, PID-reuse-safe kill), SmartAudioGuard, and Seelen UI desensitized `status.json` bridge.
+* **Reliable Updates & Startup Guard**: Cleanly handles elevated `Sensors.exe` exits with automatic rollback; friendly prompts when launched elevated or outside `app\`, and crash diagnostics logged to `data\startup-crash.log`.
+* **9 Languages & Zero New Dependencies**: Ships with **9 interface languages** (`1,338` keys, zero diff) and atomic concurrency-safe storage.
 
 ---
 
