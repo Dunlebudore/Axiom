@@ -90,9 +90,9 @@ Fixes for first-time setup, battery readings and clipboard handling, plus local 
 
 | 版本 / Edition | 文件名 / File | 大小 / Size | 适用场景 / Best for | SHA-256 |
 | :--- | :--- | ---: | :--- | :--- |
-| **独立免环境包 / Standalone** | [`Axiom-v1.5.0-win-x64-Standalone.zip`](https://github.com/Dunlebudore/Axiom/releases/download/v1.5.0/Axiom-v1.5.0-win-x64-Standalone.zip) | 60.5 MB | 首次安装，内含微软签名运行时 / First install, signed Microsoft runtime included | `F8046E12C769A1E8B90E832906CB968FE26DD5F70E71C1D3576C612B4796B64F` |
-| **轻量安装版 / Setup** | [`Axiom-v1.5.0-win-x64-Setup.exe`](https://github.com/Dunlebudore/Axiom/releases/download/v1.5.0/Axiom-v1.5.0-win-x64-Setup.exe) | 5.8 MB | 已有运行时或覆盖升级 / Existing runtime or upgrades | `84060735B4AEBB9C3339EFB244F6E2C96323EEBA49C93E8F9B9B0896A8DE90AD` |
-| **绿色便携版 / Portable** | [`Axiom-v1.5.0-win-x64.zip`](https://github.com/Dunlebudore/Axiom/releases/download/v1.5.0/Axiom-v1.5.0-win-x64.zip) | 4.3 MB | 完整解压后运行 `app\Hub.exe`，需 .NET 8 桌面运行时 / Extract and run with .NET 8 Desktop Runtime | `095FFEDACC9259B6B2C1F271792E079F494F8EA45AB153695F9C78F2DC5DEE3A` |
+| **独立免环境包 / Standalone** | [`Axiom-v1.5.0-win-x64-Standalone.zip`](https://github.com/Dunlebudore/Axiom/releases/download/v1.5.0/Axiom-v1.5.0-win-x64-Standalone.zip) | 60.5 MB | 首次安装，内含微软签名运行时 / First install, signed Microsoft runtime included | `6C854946AE2D0FCFFC39C7A2C020512D752AA435120E8C0528E3C4123DDC67B1` |
+| **轻量安装版 / Setup** | [`Axiom-v1.5.0-win-x64-Setup.exe`](https://github.com/Dunlebudore/Axiom/releases/download/v1.5.0/Axiom-v1.5.0-win-x64-Setup.exe) | 5.8 MB | 已有运行时或覆盖升级 / Existing runtime or upgrades | `4C760BF0401D1CAFAB5A1DDDDA91F8B93EC78D4403C6B4ED9DA47C9D9114488C` |
+| **绿色便携版 / Portable** | [`Axiom-v1.5.0-win-x64.zip`](https://github.com/Dunlebudore/Axiom/releases/download/v1.5.0/Axiom-v1.5.0-win-x64.zip) | 4.3 MB | 完整解压后运行 `app\Hub.exe`，需 .NET 8 桌面运行时 / Extract and run with .NET 8 Desktop Runtime | `F8757707045E1D491792389DEEB18FAD0B5C36A588C141BB7DA26677FE5772AF` |
 
 📎 [`SHA256SUMS.txt`](https://github.com/Dunlebudore/Axiom/releases/download/v1.5.0/SHA256SUMS.txt) · 📦 [发布页 / Release notes](https://github.com/Dunlebudore/Axiom/releases/tag/v1.5.0)
 
@@ -113,6 +113,11 @@ Get-FileHash -Algorithm SHA256 -LiteralPath ".\Axiom-v1.5.0-win-x64-Setup.exe"
 **源节点 · Axiom** 是一款供个人免费使用的 Windows 桌面中枢。日常工作用效率场景，玩游戏时切换到休闲场景。按 `Alt + Space` 呼出主窗，按 `Alt + K` 或在窗口内按 `Ctrl + K` 打开命令面板。
 
 ### v1.5.0 修复了什么
+
+- **安装目录**　可使用任一本机固定硬盘。首次安装请选择可写的专用空目录。选中 Program Files 或 app 时，请核对安装器建议的实际位置。
+- **旧版修复**　从托盘退出 Axiom，备份 data 和 backup 后直接运行新安装包，确认原目录并选择“覆盖修复”。无需先卸载。遇到程序占用请退出后重试。新版卸载默认保留数据和备份。
+- **更换安装位置**　识别到原目录后，可选“迁移到新目录（保留原件）”。请选择独立、可写且支持 Windows 文件权限的空目录。确认后复制并核对 data（含已保存的凭据）和 backup，更新本程序的快捷方式和已有自启动。旧目录仍在，迁移完成后请只运行新目录中的程序。
+- **其他盘符**　修复快捷方式、应用图标、AI 额度和开发工具等功能对盘符的额外限制，保留用户设置的排除项。已安装 v1.5.0 的用户如需本次修复，请手动下载安装，同版本不会弹出自动更新提示。
 
 - **安装与更新**　修复独立包启动脚本解析失败和误读运行时安装结果的问题。运行环境就绪后才会打开安装器。启动检查与手动检查更新分别遵循授权设置。
 - **外设电量**　换手柄时清除上一台设备的电量和充电状态。只知道电量档位或有线连接时，按实际状态显示。过期和休眠读数不会触发低电量提醒。
@@ -142,6 +147,11 @@ Get-FileHash -Algorithm SHA256 -LiteralPath ".\Axiom-v1.5.0-win-x64-Setup.exe"
 **Axiom** is a free Windows desktop hub for personal use. Switch between Focus for work and Gaming for downtime. Press `Alt + Space` to bring up Axiom or `Alt + K` to open the command palette. Inside Axiom, `Ctrl + K` also opens the palette.
 
 ### Fixes in v1.5.0
+
+- **Installation folder**　Choose a writable, dedicated folder on any fixed local drive. The installer suggests a separate folder when you select Program Files or app.
+- **Repair**　Quit Axiom from the tray, back up data and backup, then run the revised installer and confirm the original folder. No prior uninstall is required. If files are busy, close the app and retry. Uninstalling keeps user data and backups.
+- **Move installation**　Once the installer finds the previous installation, you can opt to migrate to a separate empty folder that supports Windows file permissions. It copies and verifies data (including saved credentials) and backup, and redirects existing Axiom shortcuts and startup entries. The originals remain in place. Use only the new installation after migration.
+- **Drive support**　Shortcuts, application icons, AI quota sources and developer tools respect user exclusions without restricting drive letters. If you already use v1.5.0, download the revised installer manually. Same-version updates do not trigger an automatic prompt.
 
 - **Setup and updates**　The standalone launcher now handles command parsing and runtime installer exit codes correctly. It starts Setup only once the runtime is ready. Startup and manual update checks respect their own permissions.
 - **Peripheral batteries**　Switching controllers clears the previous device’s battery level and charging state. If the device reports only a range or a wired connection, Axiom shows that status. Stale readings and sleeping devices no longer trigger low-battery alerts.
