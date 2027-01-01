@@ -2,13 +2,13 @@
 
 # 源节点 · Axiom
 
-**免费的本地优先 Windows 桌面中枢，供个人使用 —— 仅提供安装包与便携版（`v1.4.5`）**  
-**A free, local-first Windows desktop hub for personal use — Binary-Only Release (`v1.4.5`)**
+**免费的本地优先 Windows 桌面中枢，供个人使用 —— 仅提供安装包与便携版（`v1.5.0`）**  
+**A free, local-first Windows desktop hub for personal use — Binary-Only Release (`v1.5.0`)**
 
-[![Release](https://img.shields.io/badge/Release-v1.4.5-2ea44f?style=flat-square)](https://github.com/Dunlebudore/Axiom/releases/tag/v1.4.5)
+[![Release](https://img.shields.io/badge/Release-v1.5.0-2ea44f?style=flat-square)](https://github.com/Dunlebudore/Axiom/releases/tag/v1.5.0)
 [![Platform](https://img.shields.io/badge/Platform-Windows%2010%2F11%20x64-0078D6?style=flat-square)](#下载与校验--downloads)
 [![Runtime](https://img.shields.io/badge/.NET%208%20Desktop%20Runtime-Bundled%20in%20Standalone-512BD4?style=flat-square)](#下载与校验--downloads)
-[![Languages](https://img.shields.io/badge/Languages-9%20%7C%201338%20Keys-6f42c1?style=flat-square)](#中文介绍)
+[![Languages](https://img.shields.io/badge/Languages-9%20%7C%201495%20Keys-6f42c1?style=flat-square)](#中文介绍)
 [![License](https://img.shields.io/badge/License-All%20Rights%20Reserved-d73a49?style=flat-square)](#版权与源码使用--copyright--source-usage)
 
 [界面预览 / Screenshots](#界面预览--screenshots) · [下载与校验 / Downloads](#下载与校验--downloads) · [中文介绍](#中文介绍) · [English](#english) · [版权与许可 / License](#版权与源码使用--copyright--source-usage)
@@ -17,10 +17,11 @@
 
 ---
 
-## 界面预览 / Screenshots
+**[v1.5.0 更新说明 / Release notes](https://github.com/Dunlebudore/Axiom/releases/tag/v1.5.0)**  
+修复首次安装、外设电量和剪贴板问题，查看本地模型额度与重置提醒。  
+Fixes for first-time setup, battery readings and clipboard handling, plus local AI quota checks and reset alerts.
 
-**v1.5.0 实机预览**　新版正在完成发布检查，当前公开下载为 [v1.4.5](https://github.com/Dunlebudore/Axiom/releases/tag/v1.4.5)。  
-**v1.5.0 preview**　These screenshots show the build undergoing final checks. The current public release is [v1.4.5](https://github.com/Dunlebudore/Axiom/releases/tag/v1.4.5).
+## 界面预览 / Screenshots
 
 <div align="center">
   <img src="./docs/preview-focus-light.png" alt="白天模式下的效率页，左侧是快捷启动与邮件，右侧是番茄钟与待办。Axiom Focus view in light mode." width="100%" />
@@ -80,49 +81,88 @@
 ## 下载与校验 / Downloads
 
 > **怎么选？/ Which Download Should I Choose?**
-> - **第一次安装 / 不确定电脑有没有 .NET 8**：请下 **独立免环境包 `Standalone.zip`（约 60.3 MB）**，解压后双击 `一键安装 Axiom (首次安装点我).cmd` 全自动离线补齐微软官方运行时并安装。
-> - **非首次用户 / 已有 .NET 8 环境**：请下 **轻量安装包 `Setup.exe`（约 5.5 MB）**，体积小巧下载快；若缺运行时会自动弹微软官方下载引导。
+>
+> - **第一次安装 / 不确定电脑有没有 .NET 8**　推荐 [**独立免环境包 `Standalone.zip`（约 60.5 MB）**](https://github.com/Dunlebudore/Axiom/releases/download/v1.5.0/Axiom-v1.5.0-win-x64-Standalone.zip)。先完整解压，再双击 `一键安装 Axiom (首次安装点我).cmd`。若缺少 .NET 8 桌面运行时（x64），脚本会用包内的微软官方安装程序离线补齐，确认环境就绪后打开 Axiom 安装器。  
+>   **First install / Unsure about .NET 8**　Download **`Standalone.zip`** (60.5 MB). Extract all files and double-click `一键安装 Axiom (首次安装点我).cmd`. It installs the bundled Microsoft .NET 8 Desktop Runtime (x64) offline if needed, then opens Axiom Setup.
+>
+> - **非首次安装 / 已有 .NET 8 桌面运行时**　推荐 [**轻量安装包 `Setup.exe`（约 5.8 MB）**](https://github.com/Dunlebudore/Axiom/releases/download/v1.5.0/Axiom-v1.5.0-win-x64-Setup.exe)。升级时选择原安装目录。若系统提示缺少运行时，请按提示前往微软官网下载，或改用上面的独立包。  
+>   **Upgrading / Already have .NET 8 Desktop Runtime**　Choose **`Setup.exe`** (5.8 MB) and select your existing installation folder. If Windows prompts for the runtime, follow the Microsoft download link or use the standalone bundle.
 
-| 版本 / Edition | 文件名 / File | 大小 / Size | 推荐人群 / Recommendation | SHA-256 |
+| 版本 / Edition | 文件名 / File | 大小 / Size | 适用场景 / Best for | SHA-256 |
 | :--- | :--- | ---: | :--- | :--- |
-| **独立免环境包（推荐首次安装）** | [`Axiom-v1.4.5-win-x64-Standalone.zip`](https://github.com/Dunlebudore/Axiom/releases/download/v1.4.5/Axiom-v1.4.5-win-x64-Standalone.zip) | 60.3 MB | 首次安装 / 无 .NET 8 环境（内置微软官方签名运行时） | `E01A7BA4851EEAE7D94CEBF9F3D1C92B14C8610F665144AD4C9ABD678B34F7B5` |
-| **轻量安装版（非首次/升级）** | [`Axiom-v1.4.5-win-x64-Setup.exe`](https://github.com/Dunlebudore/Axiom/releases/download/v1.4.5/Axiom-v1.4.5-win-x64-Setup.exe) | 5.5 MB | 已有 .NET 8 环境 / 覆盖升级（兼容软件内自动更新） | `21CF78BCC9865733FCC7431078056F2090F9C1384C00160AE93580BEF8D6EF7B` |
-| **绿色便携版 / Portable** | [`Axiom-v1.4.5-win-x64.zip`](https://github.com/Dunlebudore/Axiom/releases/download/v1.4.5/Axiom-v1.4.5-win-x64.zip) | 4.1 MB | 解压即用、数据随目录存放（需本机已有 .NET 8） | `4A95DFE4AC38E11DD4697940DA6372ED2998F0424DB4EB03600F003A8FC821F2` |
+| **独立免环境包 / Standalone** | [`Axiom-v1.5.0-win-x64-Standalone.zip`](https://github.com/Dunlebudore/Axiom/releases/download/v1.5.0/Axiom-v1.5.0-win-x64-Standalone.zip) | 60.5 MB | 首次安装，内含微软签名运行时 / First install, signed Microsoft runtime included | `F8046E12C769A1E8B90E832906CB968FE26DD5F70E71C1D3576C612B4796B64F` |
+| **轻量安装版 / Setup** | [`Axiom-v1.5.0-win-x64-Setup.exe`](https://github.com/Dunlebudore/Axiom/releases/download/v1.5.0/Axiom-v1.5.0-win-x64-Setup.exe) | 5.8 MB | 已有运行时或覆盖升级 / Existing runtime or upgrades | `84060735B4AEBB9C3339EFB244F6E2C96323EEBA49C93E8F9B9B0896A8DE90AD` |
+| **绿色便携版 / Portable** | [`Axiom-v1.5.0-win-x64.zip`](https://github.com/Dunlebudore/Axiom/releases/download/v1.5.0/Axiom-v1.5.0-win-x64.zip) | 4.3 MB | 完整解压后运行 `app\Hub.exe`，需 .NET 8 桌面运行时 / Extract and run with .NET 8 Desktop Runtime | `095FFEDACC9259B6B2C1F271792E079F494F8EA45AB153695F9C78F2DC5DEE3A` |
 
-📎 [`SHA256SUMS.txt`](https://github.com/Dunlebudore/Axiom/releases/download/v1.4.5/SHA256SUMS.txt) · 📦 [发布页 / Release Page](https://github.com/Dunlebudore/Axiom/releases/tag/v1.4.5)
+📎 [`SHA256SUMS.txt`](https://github.com/Dunlebudore/Axiom/releases/download/v1.5.0/SHA256SUMS.txt) · 📦 [发布页 / Release notes](https://github.com/Dunlebudore/Axiom/releases/tag/v1.5.0)
 
-* **安装 / 覆盖升级**：运行 `Setup.exe`（或 `Standalone.zip` 解压后的一键安装脚本）并选择原目录即可安装或升级；升级与默认卸载均完整保留 `data\` 配置与本地凭据。  
-  **Install / Upgrade**: Run `Setup.exe` (or the one-click launcher inside `Standalone.zip`) in the same directory; upgrades and default uninstall preserve `data\` and local credentials.
-* **安全提示**：未签名程序可能触发 Windows SmartScreen，点击「**更多信息**」→「**仍要运行**」即可；运行前可使用 `Get-FileHash <文件名> -Algorithm SHA256` 核对上方校验值。  
-  **Security Note**: Unsigned builds may trigger Windows SmartScreen (**More info → Run anyway**); verify the SHA-256 checksum before launching.
+**升级前 / Before upgrading**　先退出 Axiom 并备份 `data\`。便携版请保留自己的数据目录。  
+Quit Axiom and back up `data\` first. Keep your existing data folder when upgrading the portable edition.
+
+**校验下载 / Verify your download**　可在下载目录用 PowerShell 计算文件的 SHA-256，与上表或校验清单比对。若不一致，请勿运行。  
+In PowerShell, run the command below in your download folder. Compare the result with the table or checksum file. Do not run a file if the hashes differ.
+
+```powershell
+Get-FileHash -Algorithm SHA256 -LiteralPath ".\Axiom-v1.5.0-win-x64-Setup.exe"
+```
 
 ---
 
 ## 中文介绍
 
-**源节点 · Axiom** 是一款免费、克制、本地优先的 Windows 桌面效率与游戏辅助中枢（免提权 `asInvoker` 运行，零广告、零遥测）。
+**源节点 · Axiom** 是一款供个人免费使用的 Windows 桌面中枢。日常工作用效率场景，玩游戏时切换到休闲场景。按 `Alt + Space` 呼出主窗，按 `Alt + K` 或在窗口内按 `Ctrl + K` 打开命令面板。
 
-* **一键呼出、命令面板与迷你状态条**：按 `Alt + Space` 随时呼出主窗，按 `Alt + K`（窗内 `Ctrl + K`）打开全局快捷命令面板——支持词首缩写/模糊排序、**`w:` 运行中窗口秒切与最小化/置顶/安全关闭**、**`p:` Git 仓库与 Worktree 快跳及终端/IDE 启动**、**MRU 常用命令重启持久化**、`150ms` 防抖异步 `f:` Everything 秒搜、`=` 即时计算/单位换算；桌面迷你悬浮状态条支持 **Seelen UI 友好精简模式**与自定义显示字段，搭配四边贴边自动收起与全屏免打扰。
-* **AI 多模型本地探查与官方重置雷达**：AI 额度弹窗统一精简为「**本地多模型探查**」（零凭据只读聚合 Codex 多桶、Antigravity、Claude 本地统计及 `data\quota-sources\*.json`）与「**API 接口查询**」双模式，旧版自定义路径收入可折叠高级项；内置 **Radar Ultra 官方重置雷达**（`https://radarultra.com/zh-hans`），打开即刷新、条目左对齐，结合双引擎重置预警与统一哨兵筛选（全部 / 告警 / 完成）。
-* **自由拖拽排版与视觉打磨**：效率页默认将**番茄钟**（新增动态旋转矢量沙漏与无边框圆角进度条）与**邮件**上移至首屏；顶栏新增「**拖拽排版**」按钮，支持自由拖拽排序、移至左列 / 右列或切换通栏全宽，单列为空时另一列自动铺满自适应，编辑弹窗同步提供 `[自动|左列|右列|通栏]` 位置切换。
-* **原生无线外设与手柄电量**：内置纯原生 Win32 HID（**Razer / Logitech HID++ 2.0**）与纯 Win32 **BLE GATT**（`0x180F` / `0x2A19`）直读，并增强 Windows 蓝牙与 XInput 手柄（含 GameSir 盖世小鸡）识别；顶部外设条智能优先展示主力设备与低电量设备，当接收器不上报电量百分比时诚实显示「已连」而不误报 `0%`。
-* **Steam 游戏库、Dev 雷达与生态守护**：本地只读解析 Steam 游戏库，提供「继续游玩」与实时网速双折线；工具箱含 **Dev 雷达**（端口分类过滤、复制 URL、仓库终端与 4 秒安全结束）、**SmartAudioGuard** 与 **Seelen UI** 脱敏 `status.json` 桥接。
-* **可靠自动更新与启动兜底**：兼容提权 `Sensors.exe` 安全退出等待与失败自恢复；`Hub.exe` 若误以管理员身份或移出 `app\` 启动会弹出友好提示，启动异常自动写入 `data\startup-crash.log`。
-* **并发防覆盖与 9 国语言**：核心配置原子条件写入与快照校验；内置 **9 国界面语言**（共 **1,338 个翻译键**零差异），零新增第三方 NuGet 依赖。
+### v1.5.0 修复了什么
+
+- **安装与更新**　修复独立包启动脚本解析失败和误读运行时安装结果的问题。运行环境就绪后才会打开安装器。启动检查与手动检查更新分别遵循授权设置。
+- **外设电量**　换手柄时清除上一台设备的电量和充电状态。只知道电量档位或有线连接时，按实际状态显示。过期和休眠读数不会触发低电量提醒。
+- **剪贴板和待办**　预览与命令面板隐藏已识别链接中的敏感参数，并阻止将这类链接存入短语或待办。识别文字转待办失败时会提示保存失败。
+- **场景与专注**　较新版本的场景文件只读打开，避免误重置。专注期间若关联待办改了名称或日期，完成前会显示变化，请你确认。
+
+### 查看本地模型额度与重置提醒
+
+1. 点击顶部的 **AI 额度**，选择 **本地多模型探查**。授权后，Axiom 每 2 分钟检查一次可用的本地来源，也可以点 **一键重试**。
+2. 在同一面板对照 Codex、Antigravity 和 Claude 的可用数据。来源提供时间窗口时会显示 5 小时、7 天等窗口的余量和重置倒计时。Claude 本地用量统计与账户剩余额度分开显示。还可从 `data\quota-sources\*.json` 补充本地数据。
+3. 开启 **AI Agent 统一哨兵** 后，若余量不超过 50% 且预计在 30 分钟内重置，Axiom 会提前提醒。若相邻两次读数从 50% 或以下升到 75% 或以上，会提示额度恢复。同一模型的同类提醒间隔至少 30 分钟。
+4. **重置雷达** 可订阅 [Radar Ultra](https://radarultra.com/zh-hans) 的公开预告和确认消息。公告面向服务整体，个人额度以账户实际读数为准。订阅、Codex 账户查询和 API 查询均需相应联网许可。
+
+### 桌面工具
+
+- **效率**　把邮件、番茄钟、定时与重复待办、便签和常用短语安排在同一页。拖动卡片可切换左右列或通栏显示。
+- **休闲**　按 Steam、Epic 或本地来源浏览游戏，继续最近一次游玩，查看外设电量、网速并调整混音。
+- **快捷操作**　命令面板中输入 `w:` 切换窗口、`p:` 查找 Git 仓库和工作树、`f:` 调用 Everything，或输入 `=` 计算。桌面迷你状态条可按需选择显示项目。
+- **外观与联网**　提供十套配色和九种界面语言。可在设置中查看各项功能的联网条件、发送内容和关闭方式。
+
+感谢 **Radar Ultra** 提供重置动态，也感谢分享问题、复现步骤和验证结果的每位用户。
 
 ---
 
 ## English
 
-**Axiom (源节点)** is a free, restrained, local-first Windows desktop hub for everyday productivity and gaming (runs unelevated as `asInvoker`, zero ads, zero telemetry).
+**Axiom** is a free Windows desktop hub for personal use. Switch between Focus for work and Gaming for downtime. Press `Alt + Space` to bring up Axiom or `Alt + K` to open the command palette. Inside Axiom, `Ctrl + K` also opens the palette.
 
-* **Quick Recall, Command Palette & Mini Status Bar**: Press `Alt + Space` to summon the main window and `Alt + K` (or in-window `Ctrl + K`) for the global Command Palette — initials/subsequence fuzzy matching, **`w:` open window switching & minimize/topmost/safe close**, **`p:` Git repo/worktree jump & terminal/IDE launch**, persistent MRU, async `f:` Everything search, and `=` calculator/unit converter. Floating Mini Status Bar supports custom visible fields, Seelen UI compact mode, DWM 4-edge auto-docking, and fullscreen quiet detection.
-* **AI Multi-Model Local Probe & Official Reset Radar**: Consolidated AI Quota popup offers **Local Multi-Model Probe** (zero-credential aggregation of Codex buckets, Antigravity, Claude stats, and `data\quota-sources\*.json`) and **API Query** modes, plus **Radar Ultra** (`https://radarultra.com/zh-hans`) with left-aligned entries, auto-refresh on open, dual-engine reset alerts, and Agent Sentinel filtering.
-* **Free Drag-and-Drop Layout & Polish**: **Pomodoro** (with animated spinning vector hourglass and borderless rounded progress bars) and **Mail** moved to the first screen; toggle **Arrange** mode to drag cards, move left/right, or span full width with automatic empty-column stretching.
-* **Native Peripheral & Gamepad Battery**: Driver-free Win32 HID (**Razer / Logitech HID++ 2.0**) and **BLE GATT** battery telemetry plus Windows Bluetooth & XInput gamepad detection (e.g., GameSir), honestly showing `Conn.` when receivers do not report percentage.
-* **Steam Library, Dev Radar & Guards**: Read-only local Steam library parsing, dual-line network telemetry, Dev Radar (filters, copy URL, repo terminal, PID-reuse-safe kill), SmartAudioGuard, and Seelen UI desensitized `status.json` bridge.
-* **Reliable Updates & Startup Guard**: Cleanly handles elevated `Sensors.exe` exits with automatic rollback; friendly prompts when launched elevated or outside `app\`, and crash diagnostics logged to `data\startup-crash.log`.
-* **9 Languages & Zero New Dependencies**: Ships with **9 interface languages** (`1,338` keys, zero diff) and atomic concurrency-safe storage.
+### Fixes in v1.5.0
+
+- **Setup and updates**　The standalone launcher now handles command parsing and runtime installer exit codes correctly. It starts Setup only once the runtime is ready. Startup and manual update checks respect their own permissions.
+- **Peripheral batteries**　Switching controllers clears the previous device’s battery level and charging state. If the device reports only a range or a wired connection, Axiom shows that status. Stale readings and sleeping devices no longer trigger low-battery alerts.
+- **Clipboard and tasks**　Previews and the command palette hide recognized sensitive link parameters. Axiom blocks these links from saved phrases and tasks, and reports failures when saving recognized text as a task.
+- **Scenes and focus**　Newer scene files open read-only to prevent accidental resets. If a linked task changes during a focus session, you can review the new name or date before marking it complete.
+
+### Local AI quota checks and reset alerts
+
+1. Open **AI Quota** in the top bar and choose **Multi-model local probe**. With permission, Axiom checks available local sources every two minutes. You can also retry manually.
+2. Compare available readings from Codex, Antigravity and Claude. Where supported, the panel shows remaining quota and reset times for windows such as five hours and seven days. Local Claude usage statistics are separate from account balances. You can add local data in `data\quota-sources\*.json`.
+3. **AI Agent Sentinel** can warn you when quota is at 50% or less and a known reset is due within 30 minutes. It also flags a recovery from 50% or less to at least 75% between readings. Repeated alerts of the same type for a model are spaced at least 30 minutes apart.
+4. **Reset Radar** shows public forecasts and confirmations from [Radar Ultra](https://radarultra.com). Check your account for your own remaining quota. The feed, Codex account queries and API requests require network permission.
+
+### Desktop tools
+
+- **Focus**　Arrange mail, a Pomodoro timer, recurring tasks, notes and saved phrases in two columns or across the full width.
+- **Gaming**　Browse Steam, Epic and local games, resume a recent session, check battery levels and network speeds, or adjust the audio mixer.
+- **Shortcuts**　Use `w:` for windows, `p:` for Git repositories and worktrees, `f:` for Everything search and `=` for calculations. Choose which readings appear on the desktop mini monitor.
+- **Appearance and connections**　Choose from ten color presets and nine interface languages. Settings explain when features go online, what they send and how to turn them off.
+
+Thanks to **Radar Ultra** for the reset feed and to everyone who reported issues, shared reproduction steps and tested fixes.
 
 ---
 
