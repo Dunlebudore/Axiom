@@ -19,34 +19,59 @@
 
 ## 界面预览 / Screenshots
 
+**v1.5.0 实机预览**　新版正在完成发布检查，当前公开下载为 [v1.4.5](https://github.com/Dunlebudore/Axiom/releases/tag/v1.4.5)。  
+**v1.5.0 preview**　These screenshots show the build undergoing final checks. The current public release is [v1.4.5](https://github.com/Dunlebudore/Axiom/releases/tag/v1.4.5).
+
 <div align="center">
-  <img src="./docs/preview-focus-light.jpg" alt="源节点 Axiom 效率场景（白天模式）" width="100%" />
+  <img src="./docs/preview-focus-light.png" alt="白天模式下的效率页，左侧是快捷启动与邮件，右侧是番茄钟与待办。Axiom Focus view in light mode." width="100%" />
   <br />
   <sub>
-    <b>效率场景 · 白天模式</b>：待办定时与周期重复、番茄钟动态沙漏、邮件、快捷启动、剪贴板历史、极简便签、常用短语、今日简报与顶栏硬件 / 原生外设电量<br />
-    <b>Focus Scene · Light Theme</b>: Recurring To-Dos, Animated Hourglass Pomodoro, Mail, Quick Launch, Clipboard History, Scratchpad, Phrases, Daily Brief & Native Hardware / Peripheral Bar
+    <b>效率场景 · 白天模式</b>　把快捷启动、邮件、番茄钟和待办放在同一页，顶部显示 AI 额度与重置提醒。<br />
+    <b>Focus · Light theme</b>　See shortcuts, mail, the Pomodoro timer and tasks together, with AI quota and reset alerts at the top.
   </sub>
 </div>
 
 <br />
 
 <div align="center">
-  <img src="./docs/preview-relax-dark.jpg" alt="源节点 Axiom 休闲场景（黑夜模式）" width="100%" />
+  <img src="./docs/preview-ai-quota.png" alt="AI 额度面板展示不同时间窗口的余量、重置倒计时和 Radar Ultra 动态。AI quota windows, countdowns and reset feed." width="520" />
   <br />
   <sub>
-    <b>休闲场景 · 黑夜模式</b>：Steam 游戏库与继续游玩、音频与混音、显示刷新率与 HDR、游戏准备实时网速双折线<br />
-    <b>Relax & Gaming Scene · Dark Theme</b>: Steam Library & Continue Playing, Audio & Mixer, Refresh Rate & Inline HDR, Game Readiness Telemetry
+    <b>本地多模型检测 · 重置提醒</b>　对照不同模型的 5 小时和 7 天额度，查看下次重置倒计时与 Radar Ultra 公告。可用数据取决于来源。<br />
+    <b>Local AI quota checks · Reset alerts</b>　Compare 5-hour and 7-day limits where available, see when a window resets and read Radar Ultra notices.
   </sub>
 </div>
 
 <br />
 
 <div align="center">
-  <img src="./docs/preview-palette-dark.jpg" alt="源节点 Axiom 快捷命令面板（黑夜模式）" width="100%" />
+  <img src="./docs/preview-relax-dark.png" alt="黑夜模式下的休闲页与本地游戏库，可按 Steam、Epic 和本地游戏筛选。Dark gaming view and local library." width="100%" />
   <br />
   <sub>
-    <b>快捷命令面板 · 黑夜模式</b>：`w:` 运行中窗口秒切、`p:` Git 仓库与 Worktree 快跳、词首缩写模糊匹配与副动作胶囊<br />
-    <b>Command Palette · Dark Theme</b>: `w:` Open Window Switcher, `p:` Git Repo & Worktree Quick Jump, Initials/Subsequence Fuzzy Match & Secondary Actions
+    <b>休闲场景 · 黑夜模式</b>　从最近玩过的游戏继续，按来源筛选游戏库，同时查看外设电量和网络吞吐。<br />
+    <b>Gaming · Dark theme</b>　Resume a recent game, filter your library by source and keep an eye on peripheral batteries and network traffic.
+  </sub>
+</div>
+
+<br />
+
+<div align="center">
+  <img src="./docs/preview-themes.png" alt="外观与护眼设置中的十套配色、日落切换和亮度滑块。Ten color presets, sunset switching and brightness controls." width="100%" />
+  <br />
+  <sub>
+    <b>外观与护眼 · 暗夜琥珀</b>　从十套配色中选一个起点，微调背景、卡片和强调色，也可以随日出日落切换主题。<br />
+    <b>Appearance · Amber at night</b>　Start with one of ten presets, adjust the background, cards and accent color, or switch themes at sunrise and sunset.
+  </sub>
+</div>
+
+<br />
+
+<div align="center">
+  <img src="./docs/preview-desktop.png" alt="桌面左上角的圆形迷你状态条显示网络速度及 CPU 和 GPU 状态。Compact Axiom monitor in the upper-left corner." width="100%" />
+  <br />
+  <sub>
+    <b>桌面 · 迷你状态条</b>　主窗口收起后，左上角的小圆窗显示网速、CPU 和 GPU 的负载与温度。<br />
+    <b>Desktop · Mini monitor</b>　With the main window out of the way, the small circle at the top left shows network speeds, CPU and GPU load, and temperatures.
   </sub>
 </div>
 
